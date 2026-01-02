@@ -1,0 +1,18 @@
+# Instalar Cypress
+npm install --save-dev cypress
+
+# Abrir Cypress por primera vez (crea estructura)
+npx cypress open
+
+# Ejecutar tests headless
+npx cypress run
+
+Estructura de proyecto Cypress:
+
+cypress/
+├── fixtures/          # Datos de test (JSON, imágenes)
+├── integration/       # Tests E2E
+├── plugins/          # Plugins y configuración
+└── support/          # Comandos personalizados
+
+cypress.json          # Configuración global

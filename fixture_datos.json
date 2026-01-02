@@ -1,0 +1,20 @@
+// cypress/fixtures/users.json
+{
+  "admin": {
+    "name": "Admin User",
+    "email": "admin@test.com",
+    "password": "admin123",
+    "role": "admin"
+  },
+  "user": {
+    "name": "Regular User",
+    "email": "user@test.com",
+    "password": "user123",
+    "role": "user"
+  }
+}
+
+// Uso en tests
+cy.fixture('users').then((users) => {
+  cy.login(users.admin.email, users.admin.password);
+});
